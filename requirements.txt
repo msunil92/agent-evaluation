@@ -1,0 +1,10 @@
+langchain>=1.0,<2.0
+langgraph>=1.0,<2.0
+langchain-groq>=1.0
+python-dotenv
+pydantic
+# urllib3 2.x requires OpenSSL 1.1.1+; macOS system Python links LibreSSL 2.8.3
+urllib3<2
+deepeval
+fastapi
+uvicorn
